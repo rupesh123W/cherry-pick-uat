@@ -1,11 +1,11 @@
 
 # Databricks notebook source
 
-timeout = 2000
+timeout = 1800
 
 # COMMAND ----------
 
-retry_count = 6
+retry_count = 5
 
 print(timeout, retry_count)
 
